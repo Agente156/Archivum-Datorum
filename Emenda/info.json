@@ -855,6 +855,12 @@
         "marcat": false,
         "categoria": "Begudes",
         "quantitat": 0
+      },
+      {
+        "nom": "All congealt",
+        "marcat": false,
+        "categoria": "Altres",
+        "quantitat": 0
       }
     ]
   },
