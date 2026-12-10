@@ -1380,7 +1380,7 @@
       },
       {
         "nom": "Yatekomo pollastre",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Primer plats",
         "quantitat": 0
       },
