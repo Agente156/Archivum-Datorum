@@ -867,6 +867,12 @@
         "marcat": true,
         "categoria": "Làctics",
         "quantitat": 0
+      },
+      {
+        "nom": "Xips vegetals",
+        "marcat": false,
+        "categoria": "Altres",
+        "quantitat": 0
       }
     ]
   },
