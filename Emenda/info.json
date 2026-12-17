@@ -926,8 +926,8 @@
         "quantitat": 0
       },
       {
-        "nom": "Plàtans",
-        "marcat": false,
+        "nom": "Plàtans 🍌",
+        "marcat": true,
         "categoria": "Fruita",
         "quantitat": 0
       },
@@ -950,7 +950,7 @@
         "quantitat": 0
       },
       {
-        "nom": "Patates monalisa",
+        "nom": "Patates monalisa 🥔",
         "marcat": true,
         "categoria": "Hortalisses",
         "quantitat": 0
@@ -1041,7 +1041,7 @@
       },
       {
         "nom": "Mandarines 🍊",
-        "marcat": false,
+        "marcat": true,
         "categoria": "Altres",
         "quantitat": 0
       }
