@@ -888,7 +888,7 @@
       },
       {
         "nom": "Brandy Osborne",
-        "marcat": false,
+        "marcat": true,
         "categoria": "Begudes",
         "quantitat": 0
       }
