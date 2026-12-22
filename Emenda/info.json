@@ -939,7 +939,7 @@
       },
       {
         "nom": "Kiwis 🥝",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Fruita",
         "quantitat": 0
       },
