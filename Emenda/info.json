@@ -1110,7 +1110,7 @@
       },
       {
         "nom": "Fuet can duran",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Carn",
         "quantitat": 0
       },
@@ -1266,7 +1266,7 @@
       },
       {
         "nom": "Olives farcides poca sal",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Per Picar",
         "quantitat": 0
       },
