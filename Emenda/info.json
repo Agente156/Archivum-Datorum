@@ -276,13 +276,13 @@
       },
       {
         "nom": "Iceberg 🥗",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Hortalisses",
         "quantitat": 0
       },
       {
         "nom": "Enciam romana",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Hortalisses",
         "quantitat": 0
       },
@@ -882,24 +882,6 @@
       },
       {
         "nom": "Truita de patates",
-        "marcat": true,
-        "categoria": "Altres",
-        "quantitat": 0
-      },
-      {
-        "nom": "Farina força",
-        "marcat": true,
-        "categoria": "Altres",
-        "quantitat": 0
-      },
-      {
-        "nom": "Ametlla laminada",
-        "marcat": true,
-        "categoria": "Altres",
-        "quantitat": 0
-      },
-      {
-        "nom": "Chupadedos",
         "marcat": true,
         "categoria": "Altres",
         "quantitat": 0
@@ -2035,7 +2017,7 @@
     "productes": [
       {
         "nom": "Ous",
-        "marcat": true,
+        "marcat": false,
         "categoria": "Altres",
         "quantitat": 0
       },
